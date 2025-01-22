@@ -1,3 +1,4 @@
+![](https://drive.google.com/uc?export=view&id=1-wjJfBjjxVdm7WuMeTaKDXvWtCOKoBJW)
 Welcome to the HumanJoystick wiki!
 
 In this project, I demonstrate a simple yet robust implementation of a human-joystick (leaning) interface for use in VR.
@@ -5,6 +6,7 @@ Once one of the primary triggers is pressed, the user can change their body posi
 A snap-turn feature is included to facilitate rotation when the user’s chair or posture is static relative to rotation.
 Enjoy exploring the interface! Feel free to reach out with any questions or if you are interested in collaborating on future iterations.
 
+https://youtu.be/k7lDIeBFk4A
 
 # Reference
 
